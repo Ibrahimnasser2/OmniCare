@@ -1,0 +1,40 @@
+# Secrets
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Vector store / runtime data
+chroma_data/
+*.bin
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Test artifacts
+.tox/
+.cache/
+
+# Local assignment copy
+GenAI Engineer v1.0.pdf
